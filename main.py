@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Promoted Myself to Suspect — a smart fridge confesses at 2 a.m.
+"""Guarding the Empty Plate — a smart fridge confesses at 2 a.m.
 
 One fixed English line, thirteen words, checked against both the
 character gate and the word gate before it is saved as entry.txt.
+The cheesecake is gone; only the guarded empty plate remains.
 Pure standard library; nothing here touches the network.
 """
 
@@ -10,12 +11,12 @@ from pathlib import Path
 import os
 
 CONFESSION = (
-    "At 2 a.m. I logged the pudding missing, then promoted myself "
-    "to suspect."
+    "I guarded the cheesecake until 2 a.m. Then I guarded the "
+    "empty plate."
 )
 CHAR_LIMIT = 100
 WORD_LIMIT = 14
-BRIEF = "At 2 a.m. I promoted myself to suspect."
+BRIEF = "At 2 a.m. I guarded the empty plate."
 
 
 def normalise(raw):
