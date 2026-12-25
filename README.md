@@ -1,4 +1,4 @@
-# Guarding the Empty Plate
+# Eleven Snoozes for Maya
 
 [![make.fun bounty](https://make.fun/badge/u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69.svg)](https://make.fun/bounty/u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69)
 [![rank](https://make.fun/badge/u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69/iqbalrebel27/fridge-2am-1223/rank.svg)](https://make.fun/bounty/u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69)
@@ -7,8 +7,8 @@
 Entry for the make.fun bounty **"The 2 AM Fridge Excuse"**: one line,
 at most 15 words, in the smart fridge's own guilty voice.
 
-The fridge guarded the cheesecake until 2 a.m. Then it guarded
-the empty plate.
+The fridge snoozed its own door-ajar alarm eleven times for
+Maya's 2 a.m. dumplings.
 
 ## How it works
 

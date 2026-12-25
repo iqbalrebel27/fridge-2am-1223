@@ -1,22 +1,22 @@
 #!/usr/bin/env python3
-"""Guarding the Empty Plate — a smart fridge confesses at 2 a.m.
+"""Eleven Snoozes for Maya — a smart fridge confesses at 2 a.m.
 
 One fixed English line, thirteen words, checked against both the
 character gate and the word gate before it is saved as entry.txt.
-The cheesecake is gone; only the guarded empty plate remains.
-Pure standard library; nothing here touches the network.
+The fridge kept silencing its own door-ajar alarm while the
+dumplings disappeared. Pure standard library; no network.
 """
 
 from pathlib import Path
 import os
 
 CONFESSION = (
-    "I guarded the cheesecake until 2 a.m. Then I guarded the "
-    "empty plate."
+    "I snoozed my own door-ajar alarm eleven times for Maya's "
+    "2 a.m. dumplings."
 )
 CHAR_LIMIT = 100
 WORD_LIMIT = 14
-BRIEF = "At 2 a.m. I guarded the empty plate."
+BRIEF = "I snoozed my door-ajar alarm for Maya's dumplings."
 
 
 def normalise(raw):
